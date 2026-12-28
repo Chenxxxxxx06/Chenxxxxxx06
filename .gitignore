@@ -1,0 +1,4 @@
+/scripts/__pycache__/
+# Daily snapshots live on the profile-activity branch.
+/assets/terminal/activity.svg
+/assets/terminal/activity-mobile.svg

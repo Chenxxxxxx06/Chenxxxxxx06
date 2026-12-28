@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="54" viewBox="0 0 150 54">
+  <title>Homepage</title>
+  <rect x=".5" y=".5" width="149" height="53" rx="8" fill="#111924" stroke="#38475a"/>
+  <path d="M7 52.5h136" stroke="#ffb378" stroke-width="2.8" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffb378" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 16) scale(.85)">
+    <rect x="1" y="2.5" width="22" height="15" rx="1.8"/><path d="M7 21h10m-5-3.5V21M6 7l3 3-3 3m6 0h5"/>
+  </g>
+  <text x="44" y="32" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing=".5" fill="#edf4fc">HOMEPAGE</text>
+</svg>

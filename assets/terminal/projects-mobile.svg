@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="54" viewBox="0 0 150 54">
+  <title>Projects</title>
+  <rect x=".5" y=".5" width="149" height="53" rx="8" fill="#111924" stroke="#38475a"/>
+  <path d="M7 52.5h136" stroke="#8dc7ff" stroke-width="2.8" stroke-linecap="round"/>
+  <g fill="none" stroke="#8dc7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 16) scale(.85)">
+    <path d="M2 7.5v-3a1.5 1.5 0 0 1 1.5-1.5H9l2 3h9.5A1.5 1.5 0 0 1 22 7.5V19a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 19ZM2 9h20m-8 6h4m-2-2v4"/>
+  </g>
+  <text x="44" y="32" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing=".5" fill="#edf4fc">PROJECTS</text>
+</svg>
